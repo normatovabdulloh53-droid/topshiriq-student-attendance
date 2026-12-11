@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Talabalar Davomati - Kirish</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-left">
+      <div></div>
+      <div class="login-left-center">
+        <h1>Talabalar Davomati</h1>
+        <p>Kamroq harakat - ko'proq samaradorlik</p>
+      </div>
+      <div class="version">Talabalar davomati v1.0</div>
+    </div>
+
+    <div class="login-right">
+      <div class="login-card">
+        <h2>Tizimga kirish</h2>
+        <form onsubmit="kirish(event)">
+          <input type="text" id="login" placeholder="Login" required>
+          <input type="password" id="parol" placeholder="Parol" required>
+          <button type="submit" class="btn-green">Kirish</button>
+        </form>
+        <div class="login-links">
+          <a href="#">Parolni unutdingizmi?</a><br>
+          Hisobingiz yo'qmi? <a href="#">Ro'yxatdan o'ting</a>
+        </div>
+      </div>
+    </div>
+  </div>
+    <script src="script.js"></script>
+</body>
+</html>

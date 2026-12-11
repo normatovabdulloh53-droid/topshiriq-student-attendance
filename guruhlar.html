@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Talabalar Davomati - Guruhlar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Talabalar Davomati - Guruhlar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <h2>Talabalar Davomati</h2>
+      <span>Elektron jurnal</span>
+    </div>
+
+    <div class="top-search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input type="text" placeholder="Talaba F.I.Sh. qidirish...">
+    </div>
+
+    <nav class="nav-links">
+      <a href="guruhlar.html" class="active">Guruhlar</a>
+      <a href="hisobotlar.html">Hisobotlar</a>
+      <span>O'qituvchi: M.Qulmatov</span>
+      <a href="index.html" class="btn-logout">Chiqish</a>
+    </nav>
+  </header>
+
+  
+  <main class="container">
+    <div class="breadcrumb">Bosh sahifa > Guruhlar</div>
+
+    <section class="hero">
+      <h1>Davomat Nazoratini Soddalashtiring</h1>
+      <p>Barcha guruhlar va fanlar bo'yicha talabalar davomatini tezkor boshqaring</p>
+      <div class="search-box">
+        <input type="text" id="qidiruv" onkeyup="qidir()" placeholder="Guruh yoki fan nomini kiriting...">
+        <button onclick="qidir()">Qidirish</button>
+      </div>
+    </section>
+
+    <h2 class="section-title">Faol o'quv guruhlari</h2>
+
+    <div class="groups-grid" id="guruhlarRoyxati">
+      <div class="group-card" onclick="hisobotgaOtish()">
+        <h3>Kiber 5-25</h3>
+        <p>30 ta talaba • Dasturlash</p>
+      </div>
+      <div class="group-card" onclick="hisobotgaOtish()">
+        <h3>Kiber 6-25</h3>
+        <p>28 ta talaba • Tarmoq texnologiyalari</p>
+      </div>
+      <div class="group-card" onclick="hisobotgaOtish()">
+        <h3>AT 1-25</h3>
+        <p>32 ta talaba • Ma'lumotlar bazasi</p>
+      </div>
+      <div class="group-card" onclick="hisobotgaOtish()">
+        <h3>AT 2-25</h3>
+        <p>29 ta talaba • Web dasturlash</p>
+      </div>
+      <div class="group-card" onclick="hisobotgaOtish()">
+        <h3>DI 3-25</h3>
+        <p>27 ta talaba • Raqamli mantiq</p>
+      </div>
+      <div class="group-card" onclick="hisobotgaOtish()">
+        <h3>KI 4-25</h3>
+        <p>31 ta talaba • Kiberxavfsizlik</p>
+      </div>
+    </div>
+  </main>
+  
+
+  <script src="script.js"></script>
+</body>
+</html>

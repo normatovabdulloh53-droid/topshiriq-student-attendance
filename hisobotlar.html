@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Talabalar Davomati - Hisobotlar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <h2>Talabalar Davomati</h2>
+      <span>Elektron jurnal</span>
+    </div>
+    <nav class="nav-links">
+      <a href="guruhlar.html">Guruhlar</a>
+      <a href="hisobotlar.html" class="active">Hisobotlar</a>
+      <span>O'qituvchi: M.Qulmatov</span>
+      <a href="index.html" class="btn-logout">Chiqish</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb">Bosh sahifa > Hisobotlar</div>
+
+    <div class="page-header">
+      <div>
+        <h1>Davomat hisobotlari</h1>
+      </div>
+      <button class="btn-export" onclick="excelYuklash()">Excel yuklash</button>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span>O'rtacha davomat</span>
+        <h2 class="text-blue">91.4%</h2>
+      </div>
+      <div class="stat-card">
+        <span>Eng faol guruh</span>
+        <h2>Kiber 5-25</h2>
+      </div>
+      <div class="stat-card">
+        <span>Jami darslar</span>
+        <h2>48 ta</h2>
+      </div>
+    </div>
+
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>№</th>
+            <th>Guruh nomi</th>
+            <th>Talabalar soni</th>
+            <th>O'rtacha qatnashish</th>
+            <th>Holati</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01</td>
+            <td><strong>Kiber 5-25</strong></td>
+            <td>30 ta</td>
+            <td>93.3%</td>
+            <td><span class="badge badge-green">A'lo</span></td>
+          </tr>
+          <tr>
+            <td>02</td>
+            <td><strong>Kiber 6-25</strong></td>
+            <td>28 ta</td>
+            <td>89.2%</td>
+            <td><span class="badge badge-green">Yaxshi</span></td>
+          </tr>
+          <tr>
+            <td>03</td>
+            <td><strong>AT 1-25</strong></td>
+            <td>32 ta</td>
+            <td>90.6%</td>
+            <td><span class="badge badge-green">A'lo</span></td>
+          </tr>
+          <tr>
+            <td>04</td>
+            <td><strong>DI 3-25</strong></td>
+            <td>27 ta</td>
+            <td>81.5%</td>
+            <td><span class="badge badge-yellow">O'rtacha</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
